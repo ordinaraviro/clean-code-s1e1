@@ -2,7 +2,7 @@
 .page-body {
   background-color: #f8f8f8;
   color: #333;
-  font-family: Lato, sans-serif;
+  font-family: "Lato", sans-serif;
 }
 
 .page-header {
@@ -12,12 +12,12 @@
   text-align: right;
 }
 
-.page-header-img {
+.page-header__img {
   width: 100%;
 }
 
-.page-header .more-info {
-  font-family: fantasy, cursive;
+.page-header__info {
+  font-family: "Fantasy", cursive;
 }
 
 @media (max-width:768px) {
@@ -38,7 +38,7 @@
   flex-grow: 1;
 }
 
-.task-wrapper {
+.new-task__wrapper {
   display: flex;
 }
 
@@ -63,7 +63,7 @@ button {
   color: #888;
   font-size: 15px;
   width: 60px;
-  font-family: Lato, sans-serif;
+  font-family: "Lato", sans-serif;
   cursor: pointer;
 }
 
@@ -73,7 +73,7 @@ button:hover {
 
 /* Heading */
 h3,
-.new-task-label {
+.new-task__label {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -92,7 +92,7 @@ input[type="text"] {
   border: 1px solid #ddd;
   background: #fff;
   border-radius: 6px;
-  font-family: Lato, sans-serif;
+  font-family: "Lato", sans-serif;
   color: #888;
 }
 
@@ -101,12 +101,12 @@ input[type="text"]:focus {
 }
 
 /* New Task */
-.new-task-label {
+.new-task__label {
   display: block;
   margin: 0 0 20px;
 }
 
-input#new-task {
+input #new-task {
   width: 318px;
 }
 
@@ -150,7 +150,7 @@ button.delete img:hover {
 }
 
 /* Completed */
-ul#completed-tasks label {
+ul #completed-tasks label {
   text-decoration: line-through;
   color: #888;
 }
