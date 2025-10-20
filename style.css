@@ -5,28 +5,28 @@
   font-family: Lato, sans-serif;
 }
 
-.top-line {
+.page-header {
   width: 500px;
   margin: 0 auto;
   display: block;
   text-align: right;
 }
 
-.top-line-img {
+.page-header-img {
   width: 100%;
 }
 
-.top-line .more-info {
+.page-header .more-info {
   font-family: fantasy, cursive;
 }
 
 @media (max-width:768px) {
-  .top-line { 
+  .page-header { 
     text-align: center;
   }
 }
 
-.main-content {
+.page-main {
   display: block;
   width: 500px;
   margin: 0 auto 0;
